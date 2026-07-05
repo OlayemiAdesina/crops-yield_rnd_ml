@@ -1,0 +1,7 @@
+# Ignore Jupyter Notebook hidden checkpoint directories everywhere
+**/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Optional: Common macOS hidden files you should also ignore
+.DS_Store
+
