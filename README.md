@@ -63,6 +63,7 @@ Public and Private expenditures, adjusted to constant 2022 US dollars - millions
 
 ## Project Workflow
 
+```text
 Raw Data
     │
     ▼
@@ -92,7 +93,7 @@ Model Evaluation
     │
     ▼
 Interpretation & Conclusions
-
+```
 ---
 
 ## Data Preprocessing
