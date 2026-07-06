@@ -61,6 +61,40 @@ Public and Private expenditures, adjusted to constant 2022 US dollars - millions
 
 ---
 
+## Project Workflow
+
+Raw Data
+    │
+    ▼
+Data Cleaning
+    │
+    ▼
+Exploratory Data Analysis
+    │
+    ▼
+Feature Engineering
+    │
+    ├── State Target Encoding
+    ├── Crop One-Hot Encoding
+    ├── Lagged R&D Features
+    └── Rolling Average Features
+    │
+    ▼
+Predictive Modeling
+    │
+    ├── Linear Regression
+    ├── Lagged Models
+    ├── Random Forest
+    └── XGBoost
+    │
+    ▼
+Model Evaluation
+    │
+    ▼
+Interpretation & Conclusions
+
+---
+
 ## Data Preprocessing
 
 The following preprocessing steps were performed:
@@ -174,6 +208,8 @@ These results should therefore be interpreted as a **predictive assessment** of 
 │   └── 06_XGBoost.ipynb
 │
 ├── figures/
+│
+├── interactive-dashboard/
 │
 ├── results/
 │
